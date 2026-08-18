@@ -2,7 +2,7 @@ import { StringToBoolean } from "class-variance-authority/types";
 
 
 export interface Note {
-    id: String
+    id: string
     title:string
     content:string
     createdAt: number
